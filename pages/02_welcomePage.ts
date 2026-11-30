@@ -1,7 +1,6 @@
+import { selectors } from "../Utilis/locator";
+import { playwrightWrapper } from "../Utilis/pwWrapper";
 
-import { playwrightWrapper } from "../Utils/pwWrapper";
-import { loginPage } from "./01_loginPage";
-import { selectors } from "../Utils/locators";
 
 export class welcomePage extends playwrightWrapper{
     
@@ -13,7 +12,7 @@ export class welcomePage extends playwrightWrapper{
     }
     async clickOnLogout(){
 //await this.lppage.locator('.decorativeSubmit').click()
-await this.click(selectors.clickoLogout)
+await this.click(selectors.clickonLogout)
 
     }
 }
