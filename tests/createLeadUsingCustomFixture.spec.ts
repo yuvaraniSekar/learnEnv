@@ -1,4 +1,4 @@
-import { test1 } from "../Utils/customFixture";
+import { test1 } from "../Utilis/customFixture";
 import  data  from "../Data/leafTaps.json";
 import dotenv from "dotenv";
 
