@@ -1,12 +1,12 @@
-import { playwrightWrapper } from "../Utils/pwWrapper";
+import { playwrightWrapper } from "../Utilis/pwWrapper"
 import { homePage } from "./03_homePage";
-import {selectors  } from "../Utils/locators";
+import {selectors  } from "../Utilis/locator";
 
 
 export class leadPage extends playwrightWrapper{
 
     async clickOncreateLead(){
         //await this.lppage.locator("//a[text()='Create Lead']").click()
-        await this.click(selectors.Leads.clickonCreateLead)
+        await this.click(selectors.Leads.clickonCreatelead)
     }
 }

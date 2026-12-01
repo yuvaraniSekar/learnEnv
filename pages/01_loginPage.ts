@@ -5,9 +5,9 @@ Actions performed for login page
 3. click login button */
 /// <reference types="node" /> 
 import { chromium, Page } from "@playwright/test";
-import { playwrightWrapper } from "../Utils/pwWrapper";
-import { selectors } from "../Utils/locators";
+import { selectors } from "../Utilis/locator"
 import { th } from "@faker-js/faker";
+import { playwrightWrapper } from "../Utilis/pwWrapper";
 
 
 

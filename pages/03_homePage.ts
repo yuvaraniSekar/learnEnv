@@ -1,7 +1,6 @@
-import { playwrightWrapper } from "../Utils/pwWrapper";
-import { welcomePage } from "./02_welcomePage";
-import { selectors } from "../Utils/locators";
-;
+import { selectors } from "../Utilis/locator";
+import { playwrightWrapper } from "../Utilis/pwWrapper";
+
 
 export class homePage extends playwrightWrapper{
 

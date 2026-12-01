@@ -1,8 +1,8 @@
 import { leadPage } from "./04_leadPage";
 import { fa, faker } from "@faker-js/faker";
 //import {  } from "module";
-import { selectors } from "../Utils/locators";
-import { playwrightWrapper } from "../Utils/pwWrapper";
+import { selectors } from "../Utilis/locator";
+import { playwrightWrapper } from "../Utilis/pwWrapper";
 
 export class createLeadPage extends playwrightWrapper{
 
